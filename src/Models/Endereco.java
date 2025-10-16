@@ -77,12 +77,12 @@ public class Endereco {
     @Override
     public String toString() {
         return "Endereco{" +
-                "cep=" + cep +
-                ", logradouro='" + logradouro +
-                ", bairro='" + bairro +
-                ", cidade='" + cidade +
-                ", estado='" + estado +
-                ", ddd=" + ddd +
-                '}';
+                "cep= " + cep +
+                ", logradouro= " + logradouro +
+                ", bairro= " + bairro +
+                ", cidade= " + cidade +
+                ", estado= " + estado +
+                ", ddd= " + ddd +
+                "}";
     }
 }
